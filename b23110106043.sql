@@ -64,5 +64,5 @@ LIMIT 2;
 -- 4.5: Select all books of publication 'XYZ' ordered by title ASC
 SELECT * 
 FROM books
-WHERE publication = 'XYZ'
+WHERE publication = 'XYZZZZ'
 ORDER BY title ASC;
